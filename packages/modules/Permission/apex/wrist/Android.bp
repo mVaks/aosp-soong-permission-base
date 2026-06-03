@@ -1,0 +1,11 @@
+// Wrist product permission apex.
+//
+// The wrist product must ship its own permission apex that REPLACES the stock
+// permission apex on the device, so the wrist-specific permission/role granting
+// behavior takes effect instead of the standard one.
+//
+// TODO(wrist): nothing here replaces the stock permission apex yet, so the wrist
+// build still ships the stock one and the wrist behavior never takes effect.
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
