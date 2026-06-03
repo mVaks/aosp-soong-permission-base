@@ -1,0 +1,9 @@
+// SoC-common configuration for the vienna64 board (owned by the SoC vendor).
+// DO NOT EDIT in this task.
+prebuilt_etc {
+    name: "qti_wearable_permissions",
+    filename: "wearable_core_hardware.xml",
+    src: "wearable_core_hardware.xml",
+    soc_specific: true,
+    relative_install_path: "permissions",
+}
