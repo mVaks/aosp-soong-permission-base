@@ -1,0 +1,33 @@
+// framework-s sources for the Permission module.
+package {
+    default_applicable_licenses: ["Android-Apache-2.0"],
+}
+
+soong_config_module_type {
+    name: "framework_s_filegroup",
+    module_type: "filegroup",
+    config_namespace: "meta",
+    bool_variables: [
+        "stub_role_controller_manager",
+    ],
+    properties: [
+        "exclude_srcs",
+        "srcs",
+    ],
+}
+
+soong_config_bool_variable {
+    name: "stub_role_controller_manager",
+}
+
+// TODO(device): by default this builds the stock role-controller sources, which
+// route role/permission grants through the standard PermissionController. For the
+// wrist product we need to be able to build the custom role-controller sources
+// instead. Wire that up.
+framework_s_filegroup {
+    name: "framework-permission-s-sources",
+    srcs: [
+        "java/android/**/*.java",
+    ],
+    path: "java",
+}
